@@ -16,8 +16,8 @@
 
 ### 🧑‍💻 About me
 
-- 💼 **Odoo ERP & full-stack developer**: custom modules, integrations, migrations and portals on **Odoo 17, 18 and 19**
-- 🏢 Currently working on an **Odoo 18 Enterprise implementation** for Al-Jawdah Group, Saudi Arabia
+- 💼 **Odoo ERP & full-stack developer**: custom modules, integrations, migrations and portals on **Odoo 14, 15, 16, 17, 18 and 19**
+- 🏢 Currently working on an **Odoo 19 Enterprise implementation**
 - 📱 Building **Flutter apps connected to Odoo**: HR, visitor management, loyalty, chat
 - 🐍 **Python backends** with FastAPI, data pipelines and automation scripts
 - 🔐 Exploring **AI/ML and cybersecurity**, and building learning platforms for both
